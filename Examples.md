@@ -54,3 +54,6 @@ TrinityPyDatabase.connect("127.0.0.1", 3306, "trinity", "trinity", "auth", "char
 
 TrinityPyDatabase.set_player_money("Kalaumyaymoo", 900000)
 ```
+
+Check out further documentation!
+[TrinityPyAuth](https://github.com/UltraFuture7000/TrinityPy/wiki/TrinityPyAuth-documentation) and [TrinityPyDatabase](https://github.com/UltraFuture7000/TrinityPy/wiki/TrinityPyDatabase-documentation)
