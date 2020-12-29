@@ -123,7 +123,7 @@ name: str<br>
 money: int<br>
 Sets a user's money, where ``money`` is the amount in copper to be set, and the ``username`` is the name of the character.<br>
 **Based on testing, it is recommended you ensure players are logged out before calling this!**<br>
-_Tip: Check if a player is online using TrinityPyDatabase.[is_player_online](https://github.com/UltraFuture7000/TrinityPy/wiki/TrinityPyDatabase-documentation/)(name)_<br>
+_Tip: Check if a player is online using TrinityPyDatabase.[is_player_online](https://github.com/UltraFuture7000/TrinityPy/wiki/TrinityPyDatabase-documentation#is_player_online)(name)_<br>
 
 ### set_player_level()
 ``TrinityPyDatabase.set_player_level(username, level)``<br>
@@ -131,7 +131,7 @@ name: str<br>
 level: int<br>
 Sets a user's level, where ``level`` is the level to be set, and the ``username`` is the name of the character.<br>
 **Based on testing, it is recommended you ensure players are logged out before calling this!**<br>
-_Tip: Check if a player is online using TrinityPyDatabase.[is_player_online](https://github.com/UltraFuture7000/TrinityPy/wiki/TrinityPyDatabase-documentation/)(name)_<br>
+_Tip: Check if a player is online using TrinityPyDatabase.[is_player_online](https://github.com/UltraFuture7000/TrinityPy/wiki/TrinityPyDatabase-documentation#is_player_online)(name)_<br>
 
 ### set_player_health()
 ``TrinityPyDatabase.set_player_health(username, health)``<br>
@@ -139,7 +139,7 @@ name: str<br>
 health: int<br>
 Sets a user's health, where ``health`` is the health to be set, and the ``username`` is the name of the character.<br>
 **Based on testing, it is recommended you ensure players are logged out before calling this!**<br>
-_Tip: Check if a player is online using TrinityPyDatabase.[is_player_online](https://github.com/UltraFuture7000/TrinityPy/wiki/TrinityPyDatabase-documentation/)(name)_<br>
+_Tip: Check if a player is online using TrinityPyDatabase.[is_player_online](https://github.com/UltraFuture7000/TrinityPy/wiki/TrinityPyDatabase-documentation#is_player_online)(name)_<br>
 
 ### get_salt()
 ``TrinityPyDatabase.get_salt(username)``<br>
@@ -171,7 +171,7 @@ email: str<br>
 verifier: bytes<br>
 salt: bytes<br>
 Inserts an account into your auth database with the parameters above.<br>
-_Psst! If you're looking to create an account, you should use TrinityPyAuth.create_account() instead!_
+_Tip: If you're looking to create an account, you should use TrinityPyAuth.[create_account](https://github.com/UltraFuture7000/TrinityPy/wiki/TrinityPyDatabase-documentation#is_player_online)() instead!_
 
 ### get_account_id_by_name(name)
 ``TrinityPyDatabase.get_player_ping(_name)``<br>
@@ -203,14 +203,14 @@ Get the login flags for the given ``name``. Returns ``bytes``.
 name: str<br>
 Revive the given ``character`` the next time they login.
 **Based on testing, it is recommended you ensure players are logged out before calling this!**<br>
-_Tip: Check if a player is online using TrinityPyDatabase.[is_player_online](https://github.com/UltraFuture7000/TrinityPy/wiki/TrinityPyDatabase-documentation/)(name)_<br>
+_Tip: Check if a player is online using TrinityPyDatabase.[is_player_online](https://github.com/UltraFuture7000/TrinityPy/wiki/TrinityPyDatabase-documentation#is_player_online)(name)_<br>
 
 ### rename_character_next_login(name)
 ``TrinityPyDatabase.rename_character_next_login(name)``<br>
 name: str<br>
 Rename the given ``character`` the next time they login.
 **Based on testing, it is recommended you ensure players are logged out before calling this!**<br>
-_Tip: Check if a player is online using TrinityPyDatabase.[is_player_online](https://github.com/UltraFuture7000/TrinityPy/wiki/TrinityPyDatabase-documentation/)(name)_<br>
+_Tip: Check if a player is online using TrinityPyDatabase.[is_player_online](https://github.com/UltraFuture7000/TrinityPy/wiki/TrinityPyDatabase-documentation#is_player_online)(name)_<br>
 
 ### customize_character_next_login(name)
 ``TrinityPyDatabase.customize_character_next_login(account_name)``<br>
