@@ -1,0 +1,56 @@
+## Check if login is correct
+```
+import TrinityPyAuth
+import TrinityPyDatabase
+
+TrinityPyDatabase.connect("127.0.0.1", 3306, "trinity", "trinity", "auth", "characters")
+
+TrinityPyAuth.are_credentials_correct("TestUser123456", "hunter2")
+```
+
+## Create an account
+```
+import TrinityPyAuth
+import TrinityPyDatabase
+
+TrinityPyDatabase.connect("127.0.0.1", 3306, "trinity", "trinity", "auth", "characters")
+
+TrinityPyAuth.create_account("JokerMan456780", "iamjokerman2", "test1233@gmail.com")
+```
+
+## Change password for account
+```
+import TrinityPyAuth
+import TrinityPyDatabase
+
+TrinityPyDatabase.connect("127.0.0.1", 3306, "trinity", "trinity", "auth", "characters")
+
+TrinityPyAuth.change_password("JokerMan4567", "iamjokerman23")
+```
+
+## Get level for account
+```
+import TrinityPyDatabase
+
+TrinityPyDatabase.connect("127.0.0.1", 3306, "trinity", "trinity", "auth", "characters")
+
+TrinityPyDatabase.get_player_level("Kalaumyaymoo")
+```
+
+## Revive a player the next time they login
+```
+import TrinityPyDatabase
+
+TrinityPyDatabase.connect("127.0.0.1", 3306, "trinity", "trinity", "auth", "characters")
+
+TrinityPyDatabase.revive_character_next_login("Kalaumyaymoo")
+```
+
+## Set a player's money to 900000
+```
+import TrinityPyDatabase
+
+TrinityPyDatabase.connect("127.0.0.1", 3306, "trinity", "trinity", "auth", "characters")
+
+TrinityPyDatabase.set_player_money("Kalaumyaymoo", 900000)
+```
