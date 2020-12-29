@@ -171,7 +171,7 @@ email: str<br>
 verifier: bytes<br>
 salt: bytes<br>
 Inserts an account into your auth database with the parameters above.<br>
-_Tip: If you're looking to create an account, you should use TrinityPyAuth.[create_account](https://github.com/UltraFuture7000/TrinityPy/wiki/TrinityPyDatabase-documentation#is_player_online)() instead!_
+_Tip: If you're looking to create an account, you should use TrinityPyAuth.[create_account](https://github.com/UltraFuture7000/TrinityPy/wiki/TrinityPyAuth-documentation#create_account)() instead!_
 
 ### get_account_id_by_name(name)
 ``TrinityPyDatabase.get_player_ping(_name)``<br>
